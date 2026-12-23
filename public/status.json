@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:54:28.039Z",
+  "generatedAt": "2026-12-23T18:43:16.305Z",
   "bots": {
     "acuna-hr": {
       "id": "acuna-hr",
@@ -11,31 +11,31 @@
       "checks": {
         "mlb_api": {
           "status": "HEALTHY",
-          "latency": 85,
+          "latency": 119,
           "httpCode": 200,
           "label": "MLB Stats API",
-          "checkedAt": "2026-12-23T11:54:26.808Z"
+          "checkedAt": "2026-12-23T18:43:14.840Z"
         },
         "statcast": {
           "status": "HEALTHY",
-          "latency": 379,
+          "latency": 553,
           "httpCode": 200,
           "label": "Statcast",
-          "checkedAt": "2026-12-23T11:54:27.187Z"
+          "checkedAt": "2026-12-23T18:43:15.394Z"
         },
         "twitter_api": {
           "status": "HEALTHY",
-          "latency": 120,
+          "latency": 46,
           "httpCode": 401,
           "label": "X / Twitter API",
-          "checkedAt": "2026-12-23T11:54:27.308Z"
+          "checkedAt": "2026-12-23T18:43:15.440Z"
         },
         "gcp_function": {
           "status": "HEALTHY",
-          "latency": 54,
+          "latency": 92,
           "httpCode": 404,
           "label": "GCP Cloud Run",
-          "checkedAt": "2026-12-23T11:54:27.363Z"
+          "checkedAt": "2026-12-23T18:43:15.532Z"
         }
       },
       "twitter": {
@@ -54,7 +54,7 @@
         },
         "followerDelta7d": 0
       },
-      "scannedAt": "2026-12-23T11:54:27.657Z"
+      "scannedAt": "2026-12-23T18:43:15.766Z"
     },
     "dont-jinx-it": {
       "id": "dont-jinx-it",
@@ -66,31 +66,31 @@
       "checks": {
         "mlb_live": {
           "status": "HEALTHY",
-          "latency": 3,
+          "latency": 51,
           "httpCode": 200,
           "label": "MLB Live Feed",
-          "checkedAt": "2026-12-23T11:54:27.660Z"
+          "checkedAt": "2026-12-23T18:43:15.818Z"
         },
         "twitter_api": {
           "status": "HEALTHY",
-          "latency": 30,
+          "latency": 29,
           "httpCode": 401,
           "label": "X / Twitter API",
-          "checkedAt": "2026-12-23T11:54:27.690Z"
+          "checkedAt": "2026-12-23T18:43:15.847Z"
         },
         "gcp_pubsub": {
           "status": "HEALTHY",
-          "latency": 44,
+          "latency": 116,
           "httpCode": 404,
           "label": "GCP Pub/Sub",
-          "checkedAt": "2026-12-23T11:54:27.734Z"
+          "checkedAt": "2026-12-23T18:43:15.963Z"
         },
         "gcp_function": {
           "status": "HEALTHY",
-          "latency": 19,
+          "latency": 73,
           "httpCode": 404,
           "label": "GCP Function",
-          "checkedAt": "2026-12-23T11:54:27.754Z"
+          "checkedAt": "2026-12-23T18:43:16.036Z"
         }
       },
       "twitter": {
@@ -98,7 +98,7 @@
         "error": "Unknown Twitter API error",
         "lastTweet": null
       },
-      "scannedAt": "2026-12-23T11:54:27.790Z"
+      "scannedAt": "2026-12-23T18:43:16.076Z"
     },
     "4040-tracker": {
       "id": "4040-tracker",
@@ -113,28 +113,28 @@
           "latency": 4,
           "httpCode": 200,
           "label": "MLB Stats API",
-          "checkedAt": "2026-12-23T11:54:27.794Z"
+          "checkedAt": "2026-12-23T18:43:16.080Z"
         },
         "twitter_api": {
           "status": "HEALTHY",
-          "latency": 21,
+          "latency": 30,
           "httpCode": 401,
           "label": "X / Twitter API",
-          "checkedAt": "2026-12-23T11:54:27.816Z"
+          "checkedAt": "2026-12-23T18:43:16.110Z"
         },
         "gcp_scheduler": {
           "status": "HEALTHY",
-          "latency": 120,
+          "latency": 88,
           "httpCode": 404,
           "label": "Cloud Scheduler",
-          "checkedAt": "2026-12-23T11:54:27.936Z"
+          "checkedAt": "2026-12-23T18:43:16.199Z"
         },
         "gcp_function": {
           "status": "HEALTHY",
-          "latency": 36,
+          "latency": 42,
           "httpCode": 404,
           "label": "GCP Cloud Run",
-          "checkedAt": "2026-12-23T11:54:27.972Z"
+          "checkedAt": "2026-12-23T18:43:16.242Z"
         }
       },
       "twitter": {
@@ -142,7 +142,7 @@
         "error": "Unknown Twitter API error",
         "lastTweet": null
       },
-      "scannedAt": "2026-12-23T11:54:28.037Z"
+      "scannedAt": "2026-12-23T18:43:16.303Z"
     }
   }
 }
